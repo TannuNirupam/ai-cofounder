@@ -4,8 +4,8 @@
 right question at every stage of the 0-to-1 journey, pushes back on vague ideas, cuts scope, and then generates real
 starter code for what is left.
 
-- **Live app:** add the Vercel link here after deploying
-- **Project report:** the same link followed by `/#/report` (architecture, how the co-founder decides,
+- **Live app:** https://ai-cofounder-tannu.vercel.app
+- **Project report:** https://ai-cofounder-tannu.vercel.app/#/report (architecture, how the co-founder decides,
   measured performance, tests, SWOT, limitations)
 
 No sign-up needed. Type an idea and Google Gemini drafts the first canvas in a few seconds; a rule engine in the
